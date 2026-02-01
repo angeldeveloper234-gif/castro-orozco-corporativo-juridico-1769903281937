@@ -34,7 +34,10 @@ export function Navbar() {
                     ))}
                     <div className="flex items-center gap-4 ml-4">
                         <ThemeToggle />
-                        <Button className="bg-[#C6A87C] text-black hover:bg-[#b0936a] border-none rounded-none px-6">
+                        <Button
+                            className="bg-[#C6A87C] text-black hover:bg-[#b0936a] border-none rounded-none px-6"
+                            onClick={() => window.open("https://wa.me/5219514299409", "_blank")}
+                        >
                             <Phone className="w-4 h-4 mr-2" />
                             Llamar Ahora
                         </Button>
@@ -72,7 +75,10 @@ export function Navbar() {
                         <span className="text-sm text-zinc-400">Modo Oscuro</span>
                         <ThemeToggle />
                     </div>
-                    <Button className="w-full bg-[#C6A87C] text-black rounded-none">
+                    <Button
+                        className="w-full bg-[#C6A87C] text-black rounded-none"
+                        onClick={() => window.open("https://wa.me/5219514299409", "_blank")}
+                    >
                         Llamar Ahora
                     </Button>
                 </motion.div>

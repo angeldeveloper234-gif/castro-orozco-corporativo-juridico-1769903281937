@@ -44,7 +44,7 @@ export function Hero() {
                         <Button 
                             size="lg" 
                             className="bg-[#C6A87C] text-black hover:bg-[#b0936a] border-none rounded-none px-8 py-6 text-lg tracking-wide"
-                            onClick={() => window.open("https://wa.me/5219510000000", "_blank")}
+                            onClick={() => window.open("https://wa.me/5219514299409", "_blank")}
                         >
                             Consulta vía WhatsApp
                             <ArrowRight className="ml-2 w-5 h-5" />

@@ -7,22 +7,22 @@ export function Footer() {
                 <h2 className="text-[12vw] leading-none font-display font-bold text-[#1a1a1a] select-none">
                     CASTRO OROZCO
                 </h2>
-                
+
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 border-t border-white/10 pt-12 text-sm text-zinc-500">
                     <div className="text-center md:text-left">
                         <p>© {new Date().getFullYear()} Castro Orozco Abogados.</p>
                         <p>Todos los derechos reservados.</p>
                     </div>
-                    
+
                     <div className="flex justify-center gap-6">
-                        <a href="#" className="hover:text-[#C6A87C] transition-colors"><Facebook className="w-5 h-5" /></a>
+                        <a href="https://web.facebook.com/CastroOrozcoJuridico/" target="_blank" rel="noopener noreferrer" className="hover:text-[#C6A87C] transition-colors"><Facebook className="w-5 h-5" /></a>
                         <a href="#" className="hover:text-[#C6A87C] transition-colors"><Instagram className="w-5 h-5" /></a>
                         <a href="#" className="hover:text-[#C6A87C] transition-colors"><Linkedin className="w-5 h-5" /></a>
                     </div>
 
                     <div className="text-center md:text-right">
                         <p>Oaxaca de Juárez, México</p>
-                        <a href="mailto:contacto@castroorozco.com" className="hover:text-white">contacto@castroorozco.com</a>
+                        <a href="mailto:CRH.CORPORATIVOJURIDICO@OUTLOOK.COM" className="hover:text-white">CRH.CORPORATIVOJURIDICO@OUTLOOK.COM</a>
                     </div>
                 </div>
             </div>
