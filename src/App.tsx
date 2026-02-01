@@ -8,7 +8,6 @@ import { Footer } from "@/components/sections/Footer";
 
 import {
     WhatsAppFloat,
-    StickyCallBar,
     SocialProofToast,
     CustomCursor,
     AccessibilityMenu,
@@ -28,7 +27,6 @@ function App() {
 
             {/* Floating Widgets */}
             <WhatsAppFloat />
-            <StickyCallBar />
             <SocialProofToast />
             <CustomCursor />
             <AccessibilityMenu />

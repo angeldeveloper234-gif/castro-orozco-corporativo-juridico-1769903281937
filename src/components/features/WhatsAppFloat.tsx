@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 // --- CONFIGURATION VARIABLES ---
 // AI ENGINE: Replace these values based on client context.
-const WHATSAPP_NUMBER = "15551234567"; // International format without +
+const WHATSAPP_NUMBER = "5219514299409"; // International format without +
 const DEFAULT_MESSAGE = "Hello! I would like to schedule a consultation.";
 const POSITION = "bottom-right"; // 'bottom-right' | 'bottom-left'
 
